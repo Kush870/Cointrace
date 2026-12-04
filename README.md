@@ -2,6 +2,8 @@
 
 Unsupervised and graph-based clustering of Bitcoin transaction data to surface patterns consistent with illicit fund movement across unlabeled addresses.
 
+**Live Deployment:** [https://cointrace-sage.vercel.app/](https://cointrace-sage.vercel.app/)
+
 ## Overview
 
 CoinTrace explores how far unsupervised and graph-based clustering methods can go in flagging suspicious Bitcoin transaction behavior without relying on ground-truth labels during training. Labels in the dataset are reserved strictly for evaluation, keeping the core task genuinely unsupervised.
